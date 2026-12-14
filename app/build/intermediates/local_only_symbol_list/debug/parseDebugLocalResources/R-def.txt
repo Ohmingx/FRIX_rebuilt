@@ -1,0 +1,35 @@
+R_DEF: Internal format may change without notice
+local
+drawable bg_brutal_outline_pill
+drawable bg_brutal_purple_pill
+drawable bg_brutal_purple_rect
+drawable bg_brutal_white_card
+drawable bg_brutal_white_pill
+drawable ic_instagram_brutal
+drawable ic_launcher_background
+drawable ic_launcher_foreground
+drawable seekbar_brutal_thumb
+drawable seekbar_brutal_track
+font frix_display
+id btnGrantUsageAccess
+id btnResetUsage
+id btnSaveLimit
+id btnStartMonitoring
+id btnStopMonitoring
+id btnUnlock
+id circularUsageView
+id etUnlockCode
+id layoutUnlockSection
+id sbLimit
+id tvCircleSublabel
+id tvCombinedStatus
+id tvInstagramLimit
+id tvInstagramUsage
+id tvSelectedLimit
+id tvUnlockChallenge
+id tvUnlockError
+layout activity_main
+mipmap ic_launcher
+mipmap ic_launcher_round
+string app_name
+style Theme.FrictionApp

@@ -1,0 +1,62 @@
+[
+    {
+        "merged": "com.example.frictionapp-debug-35:/drawable_bg_brutal_white_pill.xml.flat",
+        "source": "com.example.frictionapp-main-37:/drawable/bg_brutal_white_pill.xml"
+    },
+    {
+        "merged": "C:\\Users\\licen\\.gemini\\antigravity\\brain\\00c7f997-0d18-43a8-a4a6-0d799bfb6f50\\scratch\\gradle_home\\daemon\\8.7\\com.example.frictionapp-debug-35:\\drawable_bg_brutal_white_card.xml.flat",
+        "source": "C:\\Users\\licen\\.gemini\\antigravity\\brain\\00c7f997-0d18-43a8-a4a6-0d799bfb6f50\\scratch\\gradle_home\\daemon\\8.7\\com.example.frictionapp-main-37:\\drawable\\bg_brutal_white_card.xml"
+    },
+    {
+        "merged": "com.example.frictionapp-debug-35:/layout_activity_main.xml.flat",
+        "source": "com.example.frictionapp-main-37:/layout/activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\licen\\.gemini\\antigravity\\brain\\00c7f997-0d18-43a8-a4a6-0d799bfb6f50\\scratch\\gradle_home\\daemon\\8.7\\com.example.frictionapp-debug-35:\\drawable_seekbar_brutal_track.xml.flat",
+        "source": "C:\\Users\\licen\\.gemini\\antigravity\\brain\\00c7f997-0d18-43a8-a4a6-0d799bfb6f50\\scratch\\gradle_home\\daemon\\8.7\\com.example.frictionapp-main-37:\\drawable\\seekbar_brutal_track.xml"
+    },
+    {
+        "merged": "C:\\Users\\licen\\.gemini\\antigravity\\brain\\00c7f997-0d18-43a8-a4a6-0d799bfb6f50\\scratch\\gradle_home\\daemon\\8.7\\com.example.frictionapp-debug-35:\\drawable_seekbar_brutal_thumb.xml.flat",
+        "source": "C:\\Users\\licen\\.gemini\\antigravity\\brain\\00c7f997-0d18-43a8-a4a6-0d799bfb6f50\\scratch\\gradle_home\\daemon\\8.7\\com.example.frictionapp-main-37:\\drawable\\seekbar_brutal_thumb.xml"
+    },
+    {
+        "merged": "C:\\Users\\licen\\.gemini\\antigravity\\brain\\00c7f997-0d18-43a8-a4a6-0d799bfb6f50\\scratch\\gradle_home\\daemon\\8.7\\com.example.frictionapp-debug-35:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "C:\\Users\\licen\\.gemini\\antigravity\\brain\\00c7f997-0d18-43a8-a4a6-0d799bfb6f50\\scratch\\gradle_home\\daemon\\8.7\\com.example.frictionapp-main-37:\\mipmap-anydpi-v26\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\licen\\.gemini\\antigravity\\brain\\00c7f997-0d18-43a8-a4a6-0d799bfb6f50\\scratch\\gradle_home\\daemon\\8.7\\com.example.frictionapp-debug-35:\\font_frix_display.ttf.flat",
+        "source": "C:\\Users\\licen\\.gemini\\antigravity\\brain\\00c7f997-0d18-43a8-a4a6-0d799bfb6f50\\scratch\\gradle_home\\daemon\\8.7\\com.example.frictionapp-main-37:\\font\\frix_display.ttf"
+    },
+    {
+        "merged": "C:\\Users\\licen\\.gemini\\antigravity\\brain\\00c7f997-0d18-43a8-a4a6-0d799bfb6f50\\scratch\\gradle_home\\daemon\\8.7\\com.example.frictionapp-debug-35:\\drawable_ic_instagram_brutal.xml.flat",
+        "source": "C:\\Users\\licen\\.gemini\\antigravity\\brain\\00c7f997-0d18-43a8-a4a6-0d799bfb6f50\\scratch\\gradle_home\\daemon\\8.7\\com.example.frictionapp-main-37:\\drawable\\ic_instagram_brutal.xml"
+    },
+    {
+        "merged": "C:\\Users\\licen\\.gemini\\antigravity\\brain\\00c7f997-0d18-43a8-a4a6-0d799bfb6f50\\scratch\\gradle_home\\daemon\\8.7\\com.example.frictionapp-debug-35:\\drawable_bg_brutal_purple_rect.xml.flat",
+        "source": "C:\\Users\\licen\\.gemini\\antigravity\\brain\\00c7f997-0d18-43a8-a4a6-0d799bfb6f50\\scratch\\gradle_home\\daemon\\8.7\\com.example.frictionapp-main-37:\\drawable\\bg_brutal_purple_rect.xml"
+    },
+    {
+        "merged": "C:\\Users\\licen\\.gemini\\antigravity\\brain\\00c7f997-0d18-43a8-a4a6-0d799bfb6f50\\scratch\\gradle_home\\daemon\\8.7\\com.example.frictionapp-debug-35:\\mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\licen\\.gemini\\antigravity\\brain\\00c7f997-0d18-43a8-a4a6-0d799bfb6f50\\scratch\\gradle_home\\daemon\\8.7\\com.example.frictionapp-main-37:\\mipmap-anydpi-v26\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\licen\\.gemini\\antigravity\\brain\\00c7f997-0d18-43a8-a4a6-0d799bfb6f50\\scratch\\gradle_home\\daemon\\8.7\\com.example.frictionapp-debug-35:\\drawable_ic_launcher_foreground.xml.flat",
+        "source": "C:\\Users\\licen\\.gemini\\antigravity\\brain\\00c7f997-0d18-43a8-a4a6-0d799bfb6f50\\scratch\\gradle_home\\daemon\\8.7\\com.example.frictionapp-main-37:\\drawable\\ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "C:\\Users\\licen\\.gemini\\antigravity\\brain\\00c7f997-0d18-43a8-a4a6-0d799bfb6f50\\scratch\\gradle_home\\daemon\\8.7\\com.example.frictionapp-debug-35:\\drawable_bg_brutal_purple_pill.xml.flat",
+        "source": "C:\\Users\\licen\\.gemini\\antigravity\\brain\\00c7f997-0d18-43a8-a4a6-0d799bfb6f50\\scratch\\gradle_home\\daemon\\8.7\\com.example.frictionapp-main-37:\\drawable\\bg_brutal_purple_pill.xml"
+    },
+    {
+        "merged": "C:\\Users\\licen\\.gemini\\antigravity\\brain\\00c7f997-0d18-43a8-a4a6-0d799bfb6f50\\scratch\\gradle_home\\daemon\\8.7\\com.example.frictionapp-debug-35:\\drawable_ic_launcher_background.xml.flat",
+        "source": "C:\\Users\\licen\\.gemini\\antigravity\\brain\\00c7f997-0d18-43a8-a4a6-0d799bfb6f50\\scratch\\gradle_home\\daemon\\8.7\\com.example.frictionapp-main-37:\\drawable\\ic_launcher_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\licen\\.gemini\\antigravity\\brain\\00c7f997-0d18-43a8-a4a6-0d799bfb6f50\\scratch\\gradle_home\\daemon\\8.7\\com.example.frictionapp-debug-35:\\drawable_bg_brutal_outline_pill.xml.flat",
+        "source": "C:\\Users\\licen\\.gemini\\antigravity\\brain\\00c7f997-0d18-43a8-a4a6-0d799bfb6f50\\scratch\\gradle_home\\daemon\\8.7\\com.example.frictionapp-main-37:\\drawable\\bg_brutal_outline_pill.xml"
+    },
+    {
+        "merged": "C:\\Users\\licen\\.gemini\\antigravity\\brain\\00c7f997-0d18-43a8-a4a6-0d799bfb6f50\\scratch\\gradle_home\\daemon\\8.7\\com.example.frictionapp-debug-35:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\licen\\.gemini\\antigravity\\brain\\00c7f997-0d18-43a8-a4a6-0d799bfb6f50\\scratch\\gradle_home\\daemon\\8.7\\com.example.frictionapp-main-37:\\layout\\activity_main.xml"
+    }
+]

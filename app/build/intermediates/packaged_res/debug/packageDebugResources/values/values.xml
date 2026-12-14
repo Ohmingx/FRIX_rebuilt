@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Friction App</string>
+    <style name="Theme.FrictionApp" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="android:windowBackground">#F5EC00</item>
+        <item name="android:statusBarColor">#F5EC00</item>
+        <item name="android:navigationBarColor">#F5EC00</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="colorAccent">#DF6BFF</item>
+        <item name="colorPrimary">#F5EC00</item>
+        <item name="colorPrimaryDark">#000000</item>
+    </style>
+</resources>
